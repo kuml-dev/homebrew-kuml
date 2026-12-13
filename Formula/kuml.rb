@@ -1,7 +1,7 @@
 class Kuml < Formula
   desc "Kotlin-based UML/C4 modelling and rendering tool"
   homepage "https://github.com/kuml-dev/kuml"
-  version "0.58.0"
+  version "0.59.0"
   license "Apache-2.0"
 
   # The kuml-runtime-<version>-<os>-<arch>.zip is a self-contained bundle:
@@ -20,18 +20,18 @@ class Kuml < Formula
 
   on_macos do
     on_intel do
-      url "https://github.com/kuml-dev/kUML/releases/download/v0.58.0/kuml-runtime-0.58.0-darwin-x86_64.zip"
-      sha256 "12829685cb703a73660aa577b63c3c1aeadf665eff8d836d648eddd078033caf"
+      url "https://github.com/kuml-dev/kUML/releases/download/v0.59.0/kuml-runtime-0.59.0-darwin-x86_64.zip"
+      sha256 "55eff98a0a6a73943402bc9d1c8f46ba62330089fd79107afa05c7c1fca68622"
     end
     on_arm do
-      url "https://github.com/kuml-dev/kUML/releases/download/v0.58.0/kuml-runtime-0.58.0-darwin-arm64.zip"
-      sha256 "ae05b8213d60a4951527650ec679e368168d632abf5b1057b96dae2a0c6d5db2"
+      url "https://github.com/kuml-dev/kUML/releases/download/v0.59.0/kuml-runtime-0.59.0-darwin-arm64.zip"
+      sha256 "239ac342bb16716e64cba67168fc289d974ccc8f473fb0490afe3277c603a835"
     end
   end
 
   on_linux do
-    url "https://github.com/kuml-dev/kUML/releases/download/v0.58.0/kuml-runtime-0.58.0-linux-x86_64.zip"
-    sha256 "1b99b3ca7614daf59ba998398002a77120b10211d5dcc5d58fc53270d34d2a93"
+    url "https://github.com/kuml-dev/kUML/releases/download/v0.59.0/kuml-runtime-0.59.0-linux-x86_64.zip"
+    sha256 "cf7ac1c0b3607574e69f324ca636d0c76ad192c52569d912e0d5f43622f14cbf"
   end
 
   # Without this, Homebrew's local install step (Keg#fix_dynamic_linkage) rewrites
