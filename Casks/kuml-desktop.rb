@@ -1,6 +1,6 @@
 cask "kuml-desktop" do
-  version "0.58.0"
-  sha256 "35039a0d80fe25cc5e145b30c04281c628e8aeb2d98a8ac39d4ac900ae1c39de"
+  version "0.59.0"
+  sha256 "cf3b1cbb558e2c9ecb34bcc3079e2831a41419a3aa7cb774756cc3ab831deac4"
 
   # The kuml-desktop-<version>.dmg is built by the `desktop-dmg` job in
   # kuml-dev/kuml's release.yml (V3.2.14) via the Compose Multiplatform
